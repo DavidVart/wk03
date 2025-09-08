@@ -1,0 +1,16 @@
+body {
+  background: rgb(255, 255, 255);
+}
+
+h2 {
+  color: rgb(255, 0, 0);
+  text-decoration: underline;
+}
+
+div {
+  margin: 40px;
+  border: 5px rgb(0, 0, 0);
+  width: 30%;
+  display: inline-block;
+  background-color: rgb(255, 255, 240);
+}
